@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-08T01:15:19.864505+00:00",
+  "generated_at": "2026-12-08T17:39:39.845737+00:00",
   "items": [
-    {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch",
-      "published_at": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "raw_content": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "importance": 1.8
-    },
     {
       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
@@ -20,22 +11,49 @@
       "importance": 1.8
     },
     {
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "source": "TechCrunch",
-      "published_at": "Mon, 07 Dec 2026 13:00:00 +0000",
-      "raw_content": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "published_at": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "raw_content": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "importance": 1.75
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch",
+      "published_at": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "raw_content": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi",
+      "importance": 1.75
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "published_at": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "raw_content": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to ",
+      "importance": 1.75
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "source": "The Verge",
+      "published_at": "2026-12-08T08:35:49-05:00",
+      "raw_content": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural t",
       "importance": 1.7
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
       "source": "TechCrunch",
-      "published_at": "Mon, 07 Dec 2026 15:47:33 +0000",
-      "raw_content": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "importance": 1.65
+      "published_at": "Tue, 08 Dec 2026 15:01:22 +0000",
+      "raw_content": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "importance": 1.6
     },
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -47,40 +65,76 @@
       "importance": 1.6
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch",
-      "published_at": "Mon, 07 Dec 2026 21:23:35 +0000",
-      "raw_content": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source": "The Verge",
+      "published_at": "2026-12-08T12:00:00-05:00",
+      "raw_content": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
+      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with ",
       "importance": 1.6
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
       "source": "TechCrunch",
-      "published_at": "Mon, 07 Dec 2026 20:00:00 +0000",
-      "raw_content": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "published_at": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "raw_content": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
       "importance": 1.55
     },
     {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
       "source": "TechCrunch",
-      "published_at": "Mon, 07 Dec 2026 14:09:15 +0000",
-      "raw_content": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "published_at": "Tue, 08 Dec 2026 15:41:08 +0000",
+      "raw_content": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
       "importance": 1.55
     },
     {
-      "title": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
       "source": "The Verge",
-      "published_at": "2026-12-07T07:30:00-05:00",
-      "raw_content": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
-      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren'",
+      "published_at": "2026-12-08T11:00:00-05:00",
+      "raw_content": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]",
+      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least you",
       "importance": 1.55
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge",
+      "published_at": "2026-12-08T06:35:34-05:00",
+      "raw_content": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely [&#8230;]",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Fran",
+      "importance": 1.55
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
+      "published_at": "Tue, 08 Dec 2026 17:00:38 +0000",
+      "raw_content": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "importance": 1.5
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "published_at": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "raw_content": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "importance": 1.5
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch",
+      "published_at": "Tue, 08 Dec 2026 15:47:40 +0000",
+      "raw_content": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "importance": 1.5
     },
     {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -110,12 +164,12 @@
       "importance": 1.3
     },
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "published_at": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "raw_content": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge",
+      "published_at": "2026-12-07T07:30:00-05:00",
+      "raw_content": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren'",
       "importance": 1.25
     },
     {
@@ -126,60 +180,6 @@
       "raw_content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
       "importance": 1.25
-    },
-    {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "published_at": "2026-12-05T10:00:00-05:00",
-      "raw_content": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
-      "importance": 1.25
-    },
-    {
-      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch",
-      "published_at": "Sun, 06 Dec 2026 21:03:40 +0000",
-      "raw_content": "This was probably inevitable.",
-      "summary": "This was probably inevitable.",
-      "importance": 1.2
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "published_at": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "raw_content": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "importance": 1.2
-    },
-    {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge",
-      "published_at": "2026-12-04T08:57:34-05:00",
-      "raw_content": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac",
-      "importance": 1.2
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source": "The Verge",
-      "published_at": "2026-12-04T13:45:03-05:00",
-      "raw_content": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came",
-      "importance": 1.05
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "published_at": "2026-12-04T07:00:00-05:00",
-      "raw_content": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot",
-      "importance": 1.05
     }
   ]
 }
