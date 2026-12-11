@@ -1,59 +1,149 @@
 {
-  "generated_at": "2026-12-10T12:59:46.969013+00:00",
+  "generated_at": "2026-12-11T08:52:57.620333+00:00",
   "items": [
     {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 22:19:32 +0000",
-      "raw_content": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "published_at": "2026-12-10T16:59:56-05:00",
+      "raw_content": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t",
+      "importance": 2.15
+    },
+    {
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "The Verge",
+      "published_at": "2026-12-10T12:37:01-05:00",
+      "raw_content": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [&#8230;]",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of go",
       "importance": 1.85
     },
     {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 17:50:19 +0000",
-      "raw_content": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI",
-      "importance": 1.8
-    },
-    {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 21:17:22 +0000",
-      "raw_content": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge",
+      "published_at": "2026-12-10T14:29:32-05:00",
+      "raw_content": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"d",
       "importance": 1.75
     },
     {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 19:00:00 +0000",
-      "raw_content": "Anthropic is also releasing a curated page of public artifacts.",
-      "summary": "Anthropic is also releasing a curated page of public artifacts.",
-      "importance": 1.75
+      "published_at": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "raw_content": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "importance": 1.6
     },
     {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 22:26:39 +0000",
-      "raw_content": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "importance": 1.7
+      "published_at": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "raw_content": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "importance": 1.6
     },
     {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
       "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 21:48:56 +0000",
-      "raw_content": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "importance": 1.65
+      "published_at": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "raw_content": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "importance": 1.6
+    },
+    {
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "source": "The Verge",
+      "published_at": "2026-12-10T10:00:00-05:00",
+      "raw_content": "Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [&#8230;]",
+      "summary": "Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that ca",
+      "importance": 1.6
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge",
+      "published_at": "2026-12-10T09:00:00-05:00",
+      "raw_content": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]",
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, ",
+      "importance": 1.6
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch",
+      "published_at": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "raw_content": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "importance": 1.55
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "raw_content": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "importance": 1.55
+    },
+    {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "raw_content": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "importance": 1.55
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 10 Dec 2026 15:20:13 +0000",
+      "raw_content": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "importance": 1.55
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 10 Dec 2026 14:58:02 +0000",
+      "raw_content": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "importance": 1.55
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "raw_content": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "importance": 1.55
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "published_at": "2026-12-10T16:28:16-05:00",
+      "raw_content": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence",
+      "importance": 1.55
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "raw_content": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "importance": 1.5
     },
     {
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -62,7 +152,7 @@
       "published_at": "2026-12-09T18:19:04-05:00",
       "raw_content": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
       "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and paus",
-      "importance": 1.65
+      "importance": 1.35
     },
     {
       "title": "Google is rolling out its Gemini AI agent for work",
@@ -71,34 +161,7 @@
       "published_at": "2026-12-09T09:30:00-05:00",
       "raw_content": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]",
       "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcin",
-      "importance": 1.65
-    },
-    {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source": "The Verge",
-      "published_at": "2026-12-08T16:31:00-05:00",
-      "raw_content": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in ",
-      "importance": 1.65
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch",
-      "published_at": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "raw_content": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "importance": 1.55
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 20:04:30 +0000",
-      "raw_content": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "importance": 1.55
+      "importance": 1.35
     },
     {
       "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -107,7 +170,7 @@
       "published_at": "2026-12-09T13:20:18-05:00",
       "raw_content": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]",
       "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Fe",
-      "importance": 1.55
+      "importance": 1.25
     },
     {
       "title": "The transition to post-quantum cryptography is urgent but confusing",
@@ -116,69 +179,6 @@
       "published_at": "2026-12-09T12:34:17-05:00",
       "raw_content": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some [&#8230;]",
       "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerat",
-      "importance": 1.55
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "published_at": "Thu, 10 Dec 2026 00:38:14 +0000",
-      "raw_content": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "importance": 1.5
-    },
-    {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 09 Dec 2026 20:53:13 +0000",
-      "raw_content": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-      "importance": 1.5
-    },
-    {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "source": "The Verge",
-      "published_at": "2026-12-09T07:00:00-05:00",
-      "raw_content": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intellige",
-      "importance": 1.4
-    },
-    {
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "source": "The Verge",
-      "published_at": "2026-12-08T13:00:00-05:00",
-      "raw_content": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]",
-      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, ",
-      "importance": 1.3
-    },
-    {
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "source": "The Verge",
-      "published_at": "2026-12-08T12:00:00-05:00",
-      "raw_content": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with ",
-      "importance": 1.3
-    },
-    {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "source": "The Verge",
-      "published_at": "2026-12-08T14:40:46-05:00",
-      "raw_content": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York T",
-      "importance": 1.25
-    },
-    {
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "source": "The Verge",
-      "published_at": "2026-12-08T13:21:20-05:00",
-      "raw_content": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he sai",
       "importance": 1.25
     }
   ]
