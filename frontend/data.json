@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:45:08.271196+00:00",
+  "generated_at": "2026-12-17T04:40:25.963657+00:00",
   "items": [
     {
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -18,6 +18,15 @@
       "raw_content": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
       "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
       "importance": 1.85
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "raw_content": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
+      "importance": 1.8
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -47,6 +56,15 @@
       "importance": 1.65
     },
     {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "published_at": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "raw_content": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "importance": 1.6
+    },
+    {
       "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
       "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
       "source": "TechCrunch",
@@ -69,8 +87,8 @@
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
       "published_at": "Wed, 16 Dec 2026 20:48:54 +0000",
-      "raw_content": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new ",
+      "raw_content": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
       "importance": 1.55
     },
     {
@@ -89,15 +107,6 @@
       "published_at": "Wed, 16 Dec 2026 17:39:53 +0000",
       "raw_content": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
       "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "importance": 1.55
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "raw_content": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
       "importance": 1.55
     },
     {
@@ -143,15 +152,6 @@
       "published_at": "Wed, 16 Dec 2026 20:40:00 +0000",
       "raw_content": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "importance": 1.5
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 16 Dec 2026 15:34:04 +0000",
-      "raw_content": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
       "importance": 1.5
     },
     {
