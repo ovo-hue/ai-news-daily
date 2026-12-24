@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:34:10.903083+00:00",
+  "generated_at": "2026-12-24T04:53:34.324969+00:00",
   "items": [
     {
       "title": "Claude is refusing to do a ton of math now",
@@ -47,6 +47,15 @@
       "importance": 1.55
     },
     {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "published_at": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "raw_content": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "importance": 1.55
+    },
+    {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "source": "TechCrunch",
@@ -80,15 +89,6 @@
       "published_at": "2026-12-23T05:39:56-05:00",
       "raw_content": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
       "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offe",
-      "importance": 1.55
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "published_at": "2026-12-22T17:54:35-05:00",
-      "raw_content": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
       "importance": 1.55
     },
     {
@@ -164,12 +164,12 @@
       "importance": 1.25
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch",
-      "published_at": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "raw_content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "published_at": "2026-12-22T17:54:35-05:00",
+      "raw_content": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
       "importance": 1.25
     },
     {
