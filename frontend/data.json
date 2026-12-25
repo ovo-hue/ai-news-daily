@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:39:59.874086+00:00",
+  "generated_at": "2026-12-25T13:02:45.881024+00:00",
   "items": [
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -26,15 +26,6 @@
       "published_at": "Thu, 24 Dec 2026 22:32:42 +0000",
       "raw_content": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "importance": 1.65
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "published_at": "2026-12-24T05:50:37-05:00",
-      "raw_content": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they were",
       "importance": 1.65
     },
     {
@@ -65,12 +56,12 @@
       "importance": 1.55
     },
     {
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "source": "The Verge",
-      "published_at": "2026-12-24T07:00:00-05:00",
-      "raw_content": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data cente",
+      "published_at": "2026-12-25T07:00:00-05:00",
+      "raw_content": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted",
       "importance": 1.5
     },
     {
@@ -80,6 +71,15 @@
       "published_at": "Wed, 23 Dec 2026 18:51:10 +0000",
       "raw_content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
+      "importance": 1.35
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "published_at": "2026-12-24T05:50:37-05:00",
+      "raw_content": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they were",
       "importance": 1.35
     },
     {
@@ -173,13 +173,13 @@
       "importance": 1.25
     },
     {
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "source": "The Verge",
-      "published_at": "2026-12-23T05:39:56-05:00",
-      "raw_content": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offe",
-      "importance": 1.25
+      "published_at": "2026-12-24T07:00:00-05:00",
+      "raw_content": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data cente",
+      "importance": 1.2
     }
   ]
 }
