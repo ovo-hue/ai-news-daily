@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:37:09.391695+00:00",
+  "generated_at": "2026-12-26T12:26:06.267254+00:00",
   "items": [
     {
       "title": "Claude is refusing to do a ton of math now",
@@ -26,15 +26,6 @@
       "published_at": "Thu, 24 Dec 2026 15:00:00 +0000",
       "raw_content": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "importance": 1.5
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "published_at": "2026-12-25T07:00:00-05:00",
-      "raw_content": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted",
       "importance": 1.5
     },
     {
@@ -80,15 +71,6 @@
       "published_at": "2026-12-23T11:07:21-05:00",
       "raw_content": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonpro",
-      "importance": 1.3
-    },
-    {
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge",
-      "published_at": "2026-12-23T07:00:00-05:00",
-      "raw_content": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha S",
       "importance": 1.3
     },
     {
@@ -155,6 +137,15 @@
       "importance": 1.25
     },
     {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "published_at": "2026-12-25T07:00:00-05:00",
+      "raw_content": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted",
+      "importance": 1.2
+    },
+    {
       "title": "The night sky is not your server farm",
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "source": "The Verge",
@@ -170,6 +161,15 @@
       "published_at": "Tue, 22 Dec 2026 20:43:51 +0000",
       "raw_content": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "importance": 1.1
+    },
+    {
+      "title": "No human in the loop",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "source": "The Verge",
+      "published_at": "2026-12-23T07:00:00-05:00",
+      "raw_content": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha S",
       "importance": 1.1
     },
     {
