@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:15:02.812519+00:00",
+  "generated_at": "2027-01-02T04:52:01.576544+00:00",
   "items": [
     {
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -92,24 +92,6 @@
       "importance": 1.25
     },
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "published_at": "Wed, 30 Dec 2026 00:02:26 +0000",
-      "raw_content": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "importance": 1.25
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "published_at": "Tue, 29 Dec 2026 23:23:56 +0000",
-      "raw_content": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "importance": 1.25
-    },
-    {
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "source": "The Verge",
@@ -126,6 +108,24 @@
       "raw_content": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
       "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to st",
       "importance": 1.25
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "published_at": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "raw_content": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "importance": 1.05
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "published_at": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "raw_content": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "importance": 1.05
     },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
